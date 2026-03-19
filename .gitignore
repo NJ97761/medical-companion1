@@ -1,0 +1,26 @@
+# ======================
+# Python (Backend)
+# ======================
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+
+# ======================
+# Node (Frontend)
+# ======================
+frontend/node_modules/
+
+# ======================
+# Secrets / Env
+# ======================
+.env
+backend/.env
+backend/firebase-creds.json
+
+# ======================
+# OS / Editor
+# ======================
+.DS_Store
+.vscode/
+.idea/
